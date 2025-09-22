@@ -26,7 +26,7 @@ app.get('/', (req, res) => {
   res.send('hello');
 });
 
-const port = process.env.PORT || 50001;
+const port = process.env.PORT || 5001;
 
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`);

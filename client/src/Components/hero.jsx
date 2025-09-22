@@ -46,18 +46,18 @@ const heroStyle = {
    };
 
   const imageStyle1 = {
-    maxWidth: '16%',
-    height: 'auto',
+    maxWidth: '15%',
+    height: '80%',
     borderRadius: '10px',
   };
   const imageStyle2 = {
-    maxWidth: '20%',
+    maxWidth: '15%',
     height: '80%',
     borderRadius: '10px',
   };
   const imageStyle3 = {
     maxWidth: '15%',
-    height: 'auto',
+    height: '80%',
     borderRadius: '10px',
   };
    const imageStyle4 = {
@@ -66,7 +66,7 @@ const heroStyle = {
     borderRadius: '10px',
   };
    const imageStyle5 = {
-    maxWidth: '20%',
+    maxWidth: '15%',
     height: '80%',
     borderRadius: '10px',
   };

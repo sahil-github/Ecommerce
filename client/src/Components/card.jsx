@@ -4,24 +4,23 @@ const Card = ({ image, title, description, buttonText }) => {
 
   const cardStyle = {
     width: '250px',
-    margin: '10px',
+    margin: '30px',
     boxShadow: '0 4px 8px rgba(0,0,0,0.1)',
-    borderRadius: '10px',
+    borderRadius: '20px',
     overflow: 'hidden',
     fontFamily: 'Arial, sans-serif',
-    backgroundColor: '#678787ff',
-
+    backgroundColor: '#a4a82cad',
   };
 
   const imageStyle = {
     width: '100%',
-    height: '200px',
+    height: '100%',
     objectFit: 'cover',
     
   };
 
   const contentStyle = {
-    padding: '10px',
+    padding: '5px',
   };
 
   const titleStyle = {
@@ -30,19 +29,18 @@ const Card = ({ image, title, description, buttonText }) => {
   };
 
   const descriptionStyle = {
-    fontSize: '14px',
+    fontSize: '15px',
     color: '#242426ff',
     marginBottom: '5px',
   };
 
   const buttonStyle = {
-    padding: '5px 10px',
-    backgroundColor: '#cbe486ff',
-    color: 'black',
-    border: 'none',
-    borderRadius: '5px',
+    padding: '5px 5px',
+    backgroundColor: '#121211ff',
+    color: 'red',
+    borderRadius: '50px',
     cursor: 'pointer',
-    alignSelf: 'flex-start',
+    alignSelf: 'center',
   };
 
   return (

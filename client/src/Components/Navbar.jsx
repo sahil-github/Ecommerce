@@ -1,6 +1,7 @@
 import React from 'react';
-//import { search } from '../../../Server/routes/products';
-//import { search } from '../../../Server/routes/auth';
+// import { search } from '../../../Server/routes/product';
+// import { search } from '../../../Server/routes/auth';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
@@ -13,12 +14,16 @@ const Navbar = () => {
       <input  type='text' placeholder='Search...'
       style={styles.input}/>
       </div>
-      <ul style={styles.items}>
-        <li style={styles.item}>Home</li>
-        <li style={styles.item}>Product</li>
+      {/* {/* <ul style={styles.items}>
+        <li style={styles.item} <Link to="/home">Home</li>
+        <li style={styles.item} Link to ="/product">Product </li>
         <li style={styles.item}>Login</li>
-        <li style={styles.item}>Register</li>
-      </ul>
+        <li style={styles.item}>Register</li> 
+      </ul> */}
+      <Link to="/home" style={styles.item}>Home</Link>
+      <Link to ="/product" style={styles.item}>Product</Link>
+      <Link to ="/login" style={styles.item}>Login</Link>
+      <Link to ="/register" style={styles.item}>Register</Link>
     </nav>
     </>
   );
